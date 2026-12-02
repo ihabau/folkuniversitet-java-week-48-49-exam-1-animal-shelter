@@ -1,0 +1,13 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Kompilerat
+out/
+target/
+build/
+*.class
+
+# Lokala anteckningar
+agent.md
+PRESENTATION.md
