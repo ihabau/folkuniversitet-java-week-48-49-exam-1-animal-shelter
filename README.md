@@ -47,14 +47,14 @@ Open the project in IntelliJ and run `main` in `Main.java` with the green arrow.
 
 ```text
 Animal shelter opens
-Ludde barks and weighs 12 kg
-Misse purrs and weighs 4 kg
-Sune hops and weighs 2 kg
+Buddy barks and weighs 12 kg
+Misty purrs and weighs 4 kg
+Sunny hops and weighs 2 kg
 Cannot set weight to 0 kg. Weight is still 12 kg.
-Ludde still weighs 12 kg
-Day 1: Misse gets food and water
-Day 2: Misse gets food and water
-Day 3: Misse gets food and water
+Buddy still weighs 12 kg
+Day 1: Misty gets food and water
+Day 2: Misty gets food and water
+Day 3: Misty gets food and water
 Animals in the shelter: 3
 ```
 
@@ -71,8 +71,8 @@ I used the course study guide, especially the pages about inheritance, abstract 
 I added the class `Rabbit` and two lines in `Main`:
 
 ```java
-Rabbit sune = new Rabbit("Sune", 2);
-present(sune);
+Rabbit sunny = new Rabbit("Sunny", 2);
+present(sunny);
 ```
 
 The method `present(Animal animal)` was not changed. It takes the superclass `Animal`, and a rabbit is an animal. Therefore, `Rabbit`'s own `makeSound()` runs without `Main` needing to ask which kind of animal it is. No new `if` and no `instanceof` were needed.

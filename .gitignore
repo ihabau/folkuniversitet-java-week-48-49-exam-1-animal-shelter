@@ -2,12 +2,12 @@
 .idea/
 *.iml
 
-# Kompilerat
+# Compiled output
 out/
 target/
 build/
 *.class
 
-# Lokala anteckningar
+# Local notes
 agent.md
 PRESENTATION.md
